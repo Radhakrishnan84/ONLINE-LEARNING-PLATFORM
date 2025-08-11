@@ -202,6 +202,9 @@ document.addEventListener('DOMContentLoaded', () => {
 function renderSuccess() { if (document.body.dataset.page !== 'success') return; const params = new URLSearchParams(location.search); const id = params.get('order'); qs('#orderId').textContent = id; const orders = storage('orders') || []; const order = (orders || []).find(o => o.id === id); if (order) { qs('#successSummary').innerHTML = `<div style="text-align:left;margin-top:12px"><strong>Items:</strong><ul>${order.items.map(i => `<li>${i.title} - ${i.price === 0 ? 'Free' : '₹' + i.price}</li>`).join('')}</ul><div><strong>Total:</strong> ₹${order.total}</div></div>`; } }
 
 // My courses
+// Global map to store progress bar elements by course ID for live updates
+const progressBarsMap = {};
+
 function renderMyCourses() {
   if (document.body.dataset.page !== 'mycourses') return;
 
@@ -211,7 +214,7 @@ function renderMyCourses() {
     return;
   }
 
-  // ✅ Pull orders for this user only
+  // Pull orders for this user only
   const orders = storage('orders') || [];
   const userOrders = orders.filter(o => o.user === currentUser);
 
@@ -250,6 +253,9 @@ function renderMyCourses() {
       </div>
     `;
 
+    // Store reference to progress bar element for live updates
+    progressBarsMap[course.id] = el.querySelector('.progress');
+
     // Open the video preview modal on click
     el.addEventListener('click', () => {
       showCoursePreview(course);
@@ -258,7 +264,6 @@ function renderMyCourses() {
     list.appendChild(el);
   });
 }
-
 
 function getCourseIndexFromOrders(courseId) {
   const currentUser = getCurrentUser();
@@ -270,7 +275,6 @@ function getCourseIndexFromOrders(courseId) {
   );
   return purchasedCourses.findIndex(c => c.id === courseId);
 }
-
 
 function showCoursePreview(course) {
   const modal = document.createElement('div');
@@ -305,6 +309,7 @@ function showCoursePreview(course) {
 }
 
 function updateCourseProgress(courseId, percent) {
+  // Update enrolled array state
   let enrolled = getEnrolled();
   enrolled = enrolled.map(c => {
     if (c.id === courseId || c === courseId) {
@@ -314,9 +319,11 @@ function updateCourseProgress(courseId, percent) {
   });
   setEnrolled(enrolled);
 
-  // Animate progress bar update
-  const list = qs('#myCoursesList');
-  const progressBar = list.querySelector(`.course-card:nth-child(${getCourseIndex(courseId) + 1}) .progress`);
+  // Save progress in localStorage
+  localStorage.setItem(`progress_${courseId}`, percent);
+
+  // Update progress bar width live via stored reference
+  const progressBar = progressBarsMap[courseId];
   if (progressBar) {
     progressBar.style.width = percent + '%';
   }
@@ -355,7 +362,6 @@ style.textContent = `
 }
 `;
 document.head.appendChild(style);
-
 
 
 
