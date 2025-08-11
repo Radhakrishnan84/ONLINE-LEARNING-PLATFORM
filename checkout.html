@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Checkout</title>
+<link rel="stylesheet" href="style.css">
+<style>
+.remove-btn {
+  background: #ff4d4d;
+  color: #fff;
+  border: none;
+  padding: 4px 8px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.8rem;
+}
+.remove-btn:hover {
+  background: #e60000;
+}
+</style>
+</head>
+<body data-page="checkout">
+<header class="navbar small">
+  <div class="nav-left">
+    <a class="logo" href="index.html">EduLearn</a>
+  </div>
+  <div class="nav-right">
+    <button id="darkToggle" aria-label="Toggle dark mode">🌙</button>
+    <a id="authLink" href="login.html" class="cart-link">Login</a>
+    <button class="link-1" id="logoutBtn">Logout</button>
+  </div>
+</header>
+
+<main class="container checkout-container">
+  <section class="checkout-left" id="orderSummary">
+    <h2>Order Summary</h2>
+    <div id="cartItems"></div>
+    <div class="total-row">Total: <span id="orderTotal">₹0</span></div>
+  </section>
+
+  <section class="checkout-right">
+    <h3>Billing Details</h3>
+    <form id="checkoutForm">
+      <label>Name <input name="name" id="box" required></label>
+      <label>Email <input name="email" type="email" id="box" required></label>
+      <label>Payment Method
+        <select id="box" name="method">
+          <option>Card</option>
+          <option>UPI</option>
+          <option>Netbanking</option>
+        </select>
+      </label>
+      <button type="submit" class="primary">Place Order</button>
+    </form>
+  </section>
+</main>
+
+<script src="script.js"></script>
+
+</body>
+</html>

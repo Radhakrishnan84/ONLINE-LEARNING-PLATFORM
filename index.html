@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>EduLearn - Home</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="home">
+<header class="navbar">
+  <div class="nav-left">
+    <a class="logo" href="index.html">EduLearn</a>
+    <div class="search-wrap">
+      <input id="searchInput" type="search" placeholder="Search for courses, topics...">
+    </div>
+  </div>
+  <div class="nav-right">
+    <div class="filters">
+      <select id="categoryFilter">
+        <option value="">All Categories</option>
+        <option>Tech</option>
+        <option>Design</option>
+        <option>Data</option>
+        <option>Marketing</option>
+      </select>
+      <select id="levelFilter">
+        <option value="">All Levels</option>
+        <option>Beginner</option>
+        <option>Intermediate</option>
+        <option>Advanced</option>
+      </select>
+      <select id="priceFilter">
+        <option value="">Any Price</option>
+        <option value="Free">Free</option>
+        <option value="Paid">Paid</option>
+      </select>
+    </div>
+    <button id="darkToggle" aria-label="Toggle dark mode">🌙</button>
+    <a id="authLink" href="login.html" class="cart-link">Login</a>
+    <button class="link-1" id="logoutBtn">Logout</button>
+    <a href="checkout.html" class="cart-link">Cart (<span id="cartCount">0</span>)</a>
+  </div>
+</header>
+
+<main class="container">
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Learn anything, anytime</h1>
+      <p>Top courses from industry experts. Grow your skills with hands-on projects.</p>
+    </div>
+    <img src="images/hero3.jpg" alt="hero" class="hero-img">
+  </section>
+
+  <section id="courseSection">
+    <h2 class="section-title">Popular Courses</h2>
+    <div class="course-grid" id="courseContainer"></div>
+  </section>
+</main>
+
+<!-- Footer -->
+<footer class="site-footer">
+  <div class="footer-container">
+    <div class="footer-about">
+      <h3>EduLearn</h3>
+      <p>Your platform to learn new skills, grow your career, and achieve your goals.</p>
+    </div>
+    <div class="footer-links">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="my-courses.html">My Courses</a></li>
+        <li><a href="checkout.html">Checkout</a></li>
+        <li><a href="login.html">Login</a></li>
+      </ul>
+    </div>
+    <div class="footer-contact">
+      <h4>Contact Us</h4>
+      <p>Email: support@edulearn.com</p>
+      <p>Phone: +91 98765 43210</p>
+      <div class="social-icons">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom"><p>© 2025 EduLearn. All Rights Reserved.</p></div>
+</footer>
+
+<!-- Font Awesome -->
+<script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+<script src="script.js"></script>
+</main>
+
+
+<script src="script.js"></script>
+</body>
+</html>

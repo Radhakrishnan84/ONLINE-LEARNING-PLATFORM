@@ -1,0 +1,194 @@
+[
+  {
+    "id": 1,
+    "title": "JavaScript Essentials",
+    "instructor": "Arun Kumar",
+    "price": 0,
+    "category": "Tech",
+    "level": "Beginner",
+    "rating": 4.6,
+    "thumbnail": "images/javascript.jpg",
+    "video": "videos/JavaScript tutorial for beginners 🌐.mp4",
+    "duration": "12m 02s",
+    "description": "Start your JavaScript journey with hands-on examples.",
+    "what": [
+      "Syntax & Basics",
+      "DOM",
+      "ES6 Features"
+    ],
+    "curriculum": [
+      {
+        "title": "Intro",
+        "len": "8m"
+      },
+      {
+        "title": "DOM",
+        "len": "30m"
+      },
+      {
+        "title": "Project",
+        "len": "60m"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "title": "React from Zero",
+    "instructor": "Priya Shah",
+    "price": 799,
+    "category": "Tech",
+    "level": "Intermediate",
+    "rating": 4.7,
+    "thumbnail": "images/ReactJS.jpg",
+    "video": "videos/React JS Explained In 10 Minutes.mp4",
+    "duration": "5h 0m",
+    "description": "Build modern web apps using React and Hooks.",
+    "what": [
+      "Components",
+      "Hooks",
+      "Routing"
+    ],
+    "curriculum": [
+      {
+        "title": "Setup",
+        "len": "15m"
+      },
+      {
+        "title": "Hooks",
+        "len": "40m"
+      },
+      {
+        "title": "Router",
+        "len": "45m"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Python for Data Science",
+    "instructor": "Rahul Verma",
+    "price": 999,
+    "category": "Data",
+    "level": "Intermediate",
+    "rating": 4.8,
+    "thumbnail": "images/DS with Py.jpg",
+    "video": "videos/How Is Python Used In Data Science  [For Beginners!].mp4",
+    "duration": "6h 20m",
+    "description": "Data analysis, visualization, and ML basics with Python.",
+    "what": [
+      "Pandas",
+      "Matplotlib",
+      "Intro ML"
+    ],
+    "curriculum": [
+      {
+        "title": "Pandas",
+        "len": "40m"
+      },
+      {
+        "title": "Viz",
+        "len": "35m"
+      },
+      {
+        "title": "ML Intro",
+        "len": "50m"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "title": "UI/UX Fundamentals",
+    "instructor": "Sneha R",
+    "price": 699,
+    "category": "Design",
+    "level": "Beginner",
+    "rating": 4.5,
+    "thumbnail": "images/UI-UX-Design.jpg",
+    "video": "videos/UI-UX.mp4",
+    "duration": "4h 10m",
+    "description": "Design beautiful and usable interfaces.",
+    "what": [
+      "Wireframing",
+      "Prototyping",
+      "Usability"
+    ],
+    "curriculum": [
+      {
+        "title": "Basics",
+        "len": "12m"
+      },
+      {
+        "title": "Wireframe",
+        "len": "30m"
+      },
+      {
+        "title": "Prototype",
+        "len": "50m"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Advanced SQL",
+    "instructor": "Dev Anand",
+    "price": 499,
+    "category": "Data",
+    "level": "Advanced",
+    "rating": 4.4,
+    "thumbnail": "images/sql.jpg",
+    "video": "videos/Advanced SQL.mp4",
+    "duration": "2h 45m",
+    "description": "Master complex queries and performance tuning.",
+    "what": [
+      "Joins",
+      "Indexes",
+      "Optimization"
+    ],
+    "curriculum": [
+      {
+        "title": "Joins",
+        "len": "20m"
+      },
+      {
+        "title": "Indexes",
+        "len": "25m"
+      },
+      {
+        "title": "Tuning",
+        "len": "30m"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Digital Marketing 101",
+    "instructor": "Meera Joshi",
+    "price": 299,
+    "category": "Marketing",
+    "level": "Beginner",
+    "rating": 4.3,
+    "thumbnail": "images/DM.jpg",
+    "video": "videos/Free Digital Marketing Course.mp4",
+    "duration": "3h 0m",
+    "description": "Learn SEO, Ads, and content strategies.",
+    "what": [
+      "SEO",
+      "Ads",
+      "Content"
+    ],
+    "curriculum": [
+      {
+        "title": "SEO Basics",
+        "len": "20m"
+      },
+      {
+        "title": "Ads",
+        "len": "30m"
+      },
+      {
+        "title": "Strategy",
+        "len": "40m"
+      }
+    ]
+  }
+]
